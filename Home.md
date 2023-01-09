@@ -1,8 +1,4 @@
-<!DOCTYPE html>
-<head>
-  <meta charset="utf-8">
-  <title>AMP Inabox Test</title>
-</head>
+
 
 <body>
   <script>
